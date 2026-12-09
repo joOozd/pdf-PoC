@@ -27,7 +27,7 @@ endobj
 /BaseFont/TotallyNormalFont
 /LastChar 102
 /Encoding/WinAnsiEncoding
-/FontMatrix [0.1 0 0 0.1 0 (0,console.log\('PDFJS-WORKER-PWNED',self.location.origin,self.location.href\),0)]
+/FontMatrix [0.1 0 0 0.1 0 (0,PDFJS_WORKER_EVAL_TEST(),0)]
 /Subtype/Type1
 /FirstChar 65
 /FontDescriptor 9 0 R
